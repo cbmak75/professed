@@ -490,6 +490,12 @@ h1{color:var(--pink);font-weight:700;font-size:clamp(44px,7.4vw,104px);line-heig
   .pc.chosen .pc-title{font-size:22px;font-weight:700;line-height:1.2}
   .pc.chosen .pc-text{display:block;font-style:italic;font-size:17.5px;line-height:1.45}
   .pc.chosen .pc-flag{display:none}
+  /* phones: share buttons on one tidy row under the label */
+  .share{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:22px}
+  .share span{grid-column:1/-1;margin:0 0 2px}
+  .share .sh{padding:8px 4px;font-size:13.5px;text-align:center;white-space:nowrap}
+  .hero-foot{gap:14px}
+  .hero-foot .bp-btn{flex:1 1 100%;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
