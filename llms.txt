@@ -1,6 +1,6 @@
 # professed.ai
 
-professed.ai is the argument layer of the Lawyery ecosystem. It sets out the case that a legal professional's signature, not their output, is the product, and that AI changes how legal work is made without changing who is answerable for it.
+professed.ai is a declaration for AI-native and AI-hybrid law, and the argument layer of the Lawyery ecosystem. It sets out the case that a legal professional's signature, not their output, is the product, and that AI changes how legal work is made without changing who is answerable for it. Its position applies equally to AI-native firms, where the machine takes the first pass on every matter, and AI-hybrid firms, where the lawyer decides matter by matter.
 
 Published by LAWYERY LTD, company number 13141708, a law firm authorised and regulated by the Solicitors Regulation Authority, SRA number 8001894. Written by Christopher Glen Dias, solicitor, admitted October 2001.
 

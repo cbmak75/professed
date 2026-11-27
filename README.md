@@ -1,6 +1,6 @@
 # professed.ai
 
-A declaration for AI-native law. The manifesto and thesis by Chris Dias, solicitor of England and Wales, on why rebuilding law firms around AI is right, whether a firm goes AI-native or AI-hybrid, and why the public declaration at the heart of the legal profession is the line AI must never cross.
+A declaration for AI-native and AI-hybrid law. The manifesto and thesis by Chris Dias, solicitor of England and Wales, on why rebuilding law firms around AI is right, whether a firm goes AI-native or AI-hybrid, and why the public declaration at the heart of the legal profession is the line AI must never cross.
 
 Live at [www.professed.ai](https://www.professed.ai), hosted on Netlify.
 

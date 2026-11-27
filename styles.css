@@ -103,6 +103,8 @@ header.nav{
   .nav-cta{padding:8px 12px;font-size:13.5px;margin-right:10px}
   .brand small{display:none}
 }
+/* the strapline needs room beside the manifesto button */
+@media(max-width:800px){.brand small{display:none}}
 @media(max-width:900px){
   .dd{width:100%;padding:0;margin:0}
   .dd > a::after{display:none}
