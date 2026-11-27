@@ -92,8 +92,6 @@ The five cards on the table:
 
 Why it matters: A boutique firm's budget is the partners' own money. Nobody wants to sign a licence for a tool that might be obsolete by the summer, let alone commission one. Checking the terms of what the firm already pays for, then telling the insurer in writing, is a discipline most firms have yet to put in place. Within a six month window, it is the honest starting point.
 
-A declared interest from the host: Lawyery is an AI-hybrid firm and firmly an I5 firm. We build our own tools, for our own matter types, and own what we build. The room did not follow me, and I can see exactly why.
-
 ## In one line
 
 Cautious on what the machine touches and what the firm spends; open with clients; bold on price; and a named lawyer behind everything that goes out.
