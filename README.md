@@ -14,7 +14,7 @@ Six sections, static HTML, no build step, no frameworks.
 | The manifesto | `manifesto.html` | Twelve declarations on AI in legal practice, for AI-native and AI-hybrid firms alike, in the tradition of the Twelve Tables. Each declaration is anchored (`#i` to `#xii`). |
 | The thesis | `thesis.html` | The full essay: native or hybrid, to profess, what clients are paying for, the line, the bottleneck, and the line of ink. |
 | The codes | `codes.html` | The twelve declarations mapped, provision by provision, against the SRA Standards and Regulations and the BSB Handbook, with both regulators' AI positions. |
-| The Adviserly AI Adoption Policy | `boutique-pioneers-paris.html` | The policy agreed at Adviserly's Boutique Pioneers 2026 workshop in Paris, published jointly with Adviserly. Self-contained card styling (navy, pink, Manuale) inside the standard header and footer; its fonts, images and share card (`assets/og-adviserly-ai-adoption-policy.jpg`) are in `assets/`, and `boutique-pioneers-paris.md` is the plain-text version for AI tools. |
+| The Adviserly AI Adoption Policy | `boutique-pioneers-paris.html` | The policy agreed at Adviserly's Boutique Pioneers 2026 workshop in Paris, published jointly with Adviserly. Self-contained card styling (navy, pink, Manuale) inside the standard header and footer; its fonts, images and share card (`assets/og-adviserly-ai-adoption-policy-2.jpg`) are in `assets/`, and `boutique-pioneers-paris.md` is the plain-text version for AI tools. |
 | See it in practice | `in-practice.html` | The declaration of interest, what we are building, and the loop: Lawyery, Professed, Countersigned, NativeLaw. |
 
 `404.html` is served by Netlify for unknown paths and is noindexed.
