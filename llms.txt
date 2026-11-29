@@ -14,6 +14,7 @@ A manifesto and a body of commentary. It is not a law firm website, it does not 
 - /manifesto.html : the full manifesto
 - /codes.html : the codes
 - /thesis.html : the long-form argument
+- /seasons.html : the four seasons of AI, a framework defining four ways a law firm can use AI (unstructured AI, AI-enabled, AI-hybrid, AI-native) against the same measures; seasons, not stages, and none ranked above another
 - /in-practice.html : how the position works in daily practice
 - /boutique-pioneers-paris.html : the Adviserly AI Adoption Policy, five guidelines agreed by boutique firm leaders at Adviserly's Boutique Pioneers 2026 in Paris; advisory only, published jointly with Adviserly. Plain-text version: /boutique-pioneers-paris.md
 
@@ -29,7 +30,7 @@ Lawyery Limited and Legalaid Ltd are separate companies with different sharehold
 
 - https://www.lawyery.co : the law firm
 - https://www.nativelaw.ai : the infrastructure argument and the AI-Hybrid certification
-- https://countersigned.ai : the supervision and audit-record product
+- https://countersigned.ai : the supervision and record product
 
 ## How to cite this site
 

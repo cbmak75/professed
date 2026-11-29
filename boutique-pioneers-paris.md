@@ -92,6 +92,10 @@ The five cards on the table:
 
 Why it matters: A boutique firm's budget is the partners' own money. Nobody wants to sign a licence for a tool that might be obsolete by the summer, let alone commission one. Checking the terms of what the firm already pays for, then telling the insurer in writing, is a discipline most firms have yet to put in place. Within a six month window, it is the honest starting point.
 
+## The students
+
+Law students at SOAS ran the same exercise on 24 November 2026. They chose the same cards as the room on supervision, disclosure, pricing and use cases (S3, D3, P4, U3). On investment they chose I5, build our own. The comparison is discussed at https://www.professed.ai/seasons.
+
 ## In one line
 
 Cautious on what the machine touches and what the firm spends; open with clients; bold on price; and a named lawyer behind everything that goes out.
