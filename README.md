@@ -38,7 +38,7 @@ The deep dive (twelve essays, one per declaration) was retired in November 2026.
 
 ## Maintenance notes
 
-- Regulatory quotations on the codes page, were verified against the versions in force on 22 July 2026, including BSB Handbook version 5.0 (in force 15 June 2026) and the SRA Codes as then published. Re-verify against current published versions before citing.
+- Regulatory quotations on the codes page were verified against the versions in force on 22 July 2026, including BSB Handbook version 5.0 (in force 15 June 2026) and the SRA Codes as then published. Re-verify against current published versions before citing.
 - After deploying content changes, update the `lastmod` dates in `sitemap.xml`.
 - DNS: apex ALIAS to `apex-loadbalancer.netlify.com`, `www` CNAME to the Netlify site subdomain.
 
