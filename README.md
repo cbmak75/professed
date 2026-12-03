@@ -6,7 +6,7 @@ Live at [www.professed.ai](https://www.professed.ai), hosted on Netlify.
 
 ## The site
 
-Seven sections, static HTML, no build step, no frameworks.
+Eight sections, static HTML, no build step, no frameworks.
 
 | Page | File | What it is |
 |---|---|---|
@@ -16,6 +16,7 @@ Seven sections, static HTML, no build step, no frameworks.
 | The four seasons of AI | `seasons.html` | The framework: unstructured AI, AI-enabled, AI-hybrid and AI-native defined against the same measures, why most firms belong in AI-hybrid, who owns the knowledge in each season, and the Paris and SOAS results. |
 | The codes | `codes.html` | The twelve declarations mapped, provision by provision, against the SRA Standards and Regulations and the BSB Handbook, with both regulators' AI positions. |
 | The Adviserly AI Adoption Policy | `boutique-pioneers-paris.html` | The policy agreed at Adviserly's Boutique Pioneers 2026 workshop in Paris, published jointly with Adviserly. Self-contained card styling (navy, pink, Manuale) inside the standard header and footer; its fonts, images and share card (`assets/og-adviserly-ai-adoption-policy-2.jpg`) are in `assets/`, and `boutique-pioneers-paris.md` is the plain-text version for AI tools. |
+| The SOAS Student AI Adoption Policy | `soas-college-of-law.html` | The guest class at the SOAS College of Law (24 November 2026): the first half on supervision and responsibility for AI, the second the same card exercise as Paris, and the students' choice of I5 set against the practitioners' I2. Self-contained styling after the class slides (black, gold, Source Serif 4 and Lato) inside the standard header and footer; share card `assets/og-soas-student-ai-adoption-policy.jpg`, Lawyery logo `assets/lawyery-logo.png`, plain-text version `soas-college-of-law.md`. |
 | See it in practice | `in-practice.html` | The declaration of interest, what we are building, and the loop: Lawyery, Professed, Countersigned, NativeLaw. |
 
 `404.html` is served by Netlify for unknown paths and is noindexed.
