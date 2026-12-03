@@ -429,3 +429,20 @@ footer.site a:hover{color:var(--white)}
 .codes-table td:first-child .n{display:block;font-size:13px;letter-spacing:.1em;color:var(--gold)}
 .codes-table td{vertical-align:top;line-height:1.55}
 .codes-table q{font-style:italic;color:var(--green-deep)}
+
+/* home page: framework and policy cards, each in its own page's colours */
+a.card.pick{text-decoration:none;color:inherit;border-top-width:6px;transition:transform .2s,box-shadow .2s}
+a.card.pick:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(21,19,14,.10)}
+.card.pick .codes{display:flex;gap:6px;flex-wrap:wrap}
+.card.pick .codes i{font-style:normal;font-family:'Newsreader',serif;font-size:17px;line-height:1;padding:8px 9px;border:1.5px dashed currentColor}
+.card.pick .more{font-size:14.5px;font-weight:600}
+.card.pick.seasons{border-top-color:var(--green)}
+.card.pick.seasons .codes i{font-family:'Inter',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;padding:8px 6px;color:var(--green)}
+.card.pick.seasons .more{color:var(--green)}
+.card.pick.adviserly{border-top-color:#03177a}
+.card.pick.adviserly .codes i{background:#fd8ac1;border:1.5px solid #fd8ac1;color:#03177a}
+.card.pick.adviserly .role,.card.pick.adviserly .more{color:#03177a}
+.card.pick.soas{border-top-color:#f2a900}
+.card.pick.soas .codes i{background:#080808;border:1.5px solid #080808;color:#fff}
+.card.pick.soas .codes i.gap{background:#f2a900;border-color:#f2a900;color:#080808}
+.card.pick.soas .role,.card.pick.soas .more{color:#080808}
