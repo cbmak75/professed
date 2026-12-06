@@ -8,7 +8,7 @@ Web page: https://www.professed.ai/boutique-pioneers-paris
 
 ## How it was made
 
-Five topics, five cards each, running from the sceptic to the early adopter. Teams took a topic each and chose a card, then the room debated until one final card stood for each. Every card had to pass one test: could a boutique firm adopt this within the first six months of using AI? Participants came from eight countries: the United Kingdom, France, Germany, the Netherlands, Poland, Turkey, the United States and India.
+Five topics, five cards each, running from the sceptic to the early adopter. Teams took a topic each and chose a card, then the room debated until one final card stood for each. Every card had to pass one test: could a boutique firm adopt this within the first six months of using AI? Twenty seven people took part, from eight countries: the United Kingdom, France, Germany, the Netherlands, Poland, Turkey, the United States and India. The policy records a position the room reached together, among boutique firm leaders who chose to attend a session on AI, rather than a survey of firms.
 
 ## The policy: S3, D3, P4, U3, I2
 
@@ -74,7 +74,7 @@ The five cards on the table:
 - U4 A named list of human-only moments: The machine takes the first pass on everything else. Advice on outcome, strategy, settlement, anything filed and the difficult conversation stay visibly with a human.
 - U5 AI first, by default: Every matter starts with AI at intake, research and drafting. Lawyer time goes on judgement, the client relationship and sign off.
 
-Why it matters: Both leading cards fence in the machine rather than the lawyer: nothing is the machine's unless the firm has named it. If a firm has not decided what the machine is for, its staff have decided for it, each in their own way. Read against the six month test, U3 is a starting line, not a ceiling. It is a list a firm can defend, explain to a client and check from day one.
+Why it matters: Both leading cards fence in the machine rather than the lawyer: nothing is the machine's unless the firm has named it. If a firm has not decided what the machine is for, its staff have decided for it, each in their own way. Read against the six month test, U3 is a starting line rather than a ceiling: a list a firm can defend, explain to a client and check from the first day.
 
 ### I2 Investment: Use what we already pay for
 

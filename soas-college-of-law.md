@@ -24,7 +24,7 @@ The class ran in two halves.
 
 ## Second half: the AI adoption policy exercise
 
-For thirty minutes the students acted as the partners of a new boutique law firm deciding how it would use AI. They used the same twenty five cards, in the same order, and the same test as boutique firm leaders at Adviserly's Boutique Pioneers in Paris on 13 November 2026: could every firm adopt this within the first six months of its AI implementation? The class voted on each topic by show of hands.
+For thirty minutes the students acted as the partners of a new boutique law firm deciding how it would use AI. They used the same twenty five cards, in the same order, and the same test as boutique firm leaders at Adviserly's Boutique Pioneers in Paris on 13 November 2026: could every firm adopt this within the first six months of its AI implementation? Eighteen third year students took part and voted as a single class on each topic, by show of hands, with the cards on screen; a tie or a divided class was decided by the tutor.
 
 ## The policy: S3, D3, P4, U3, I5
 
@@ -47,11 +47,11 @@ I2 is "Use what we already pay for": only AI built into software the firm alread
 
 ## Reading the gap
 
-- The students did not choose a lighter touch on supervision, disclosure, pricing or use cases. On professional responsibility the line is not generational.
+- The students did not choose a lighter touch on supervision, disclosure, pricing or use cases. On professional responsibility the line does not move with the generations.
 - The one difference is investment. The practitioners answered as the people who sign off the budget. The students answered as the people who will spend their careers inside whatever firms build now, and chose to own their tools rather than rent them.
 - These were third year students, so they enter the profession within a few years, expecting to experiment and to build.
 - Firms should be ready for this: policies that cover building as well as buying; supervision that reaches the tool as well as the output; clear terms on who owns what is built; the case law taught before anyone builds; and room to experiment with a named lawyer behind the output.
-- Caution: one class set beside one room of practitioners shows a direction, not a settled fact. The exercise will be repeated with further cohorts.
+- Caution: eighteen students in one class, set beside twenty seven practitioners in one room, show a direction rather than a settled fact; the two groups also decided differently, the practitioners in teams debating to agreement and the students by class vote. The exercise will be repeated with further cohorts.
 
 ## Related
 
